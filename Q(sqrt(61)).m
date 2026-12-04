@@ -3,7 +3,7 @@ g := P![-15, -1, 1];
 F<w> := NumberField(g);
 ZF := Integers(F);
 eps:=5*w+17;
-
+ 
 primesArray := [
 [3, 3, -w - 3],
 [3, 3, -w + 4],
